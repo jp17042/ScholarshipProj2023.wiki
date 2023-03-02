@@ -6,7 +6,10 @@
 ***
 
 ## Friday 20th Feb
-* I did some research on the internet about some project ideas I could use for my Scholarship Project. I wanted to do something for my Dad's company, as I know they will be reliable clients, and I would be able to inteview him at anytime when I have questions about the project.
-* My Dad came up with an idea of a survey software that he could send to his clients, as the one he is using now is way to dear, and other ones he has looked at arnt robust/ dosent have all the options he would like to use. I though this is a very good idea, as I can use a wide variety of programing languages, and different softwares, to create a robust/ and strong fundemental program.
+* I did some research on the internet about some project ideas I could use for my Scholarship Project. I wanted to do something for my Dad's company, as I know they will be reliable clients, and I would be able to inteview them at anytime when I have questions about the project.
+* I asked my dad to have a think about possible Ideas of projects that I could create to help out his company.
 
 ***
+
+## Friday 27th Feb
+* My Dad came up with an idea of a survey software that he could send to his clients, as the one he is using now is way to dear, and other ones he has looked at arnt robust/ dosent have all the options he would like to use. I though this is a very good idea, as I can use a wide variety of programing languages, and different softwares, to create a robust/strong fundemental program.
