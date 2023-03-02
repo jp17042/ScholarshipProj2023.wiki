@@ -13,3 +13,7 @@
 
 ## Friday 27th Feb
 * My Dad came up with an idea of a survey software that he could send to his clients, as the one he is using now is way to dear, and other ones he has looked at arnt robust/ dosent have all the options he would like to use. I though this is a very good idea, as I can use a wide variety of programing languages, and different softwares, to create a robust/strong fundemental program.
+
+## Thursday 2nd March
+* I was talking to Mr Ganess about my survey software and he said it is a brilliant idea as It will allow more customization to the surveys than other softwares.
+* I heard Mr Ganess talking to another student in my class about this framework called Django. I did some research on this framework, and came to realise it is like the WSGI Framework flask, but on steriods. It give you a more wide varieties of commands and option you can do with it, and how complex my project is going to be I decided that this was going to be the right back end WSGI frame work I was going to implement into my project
