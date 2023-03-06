@@ -23,6 +23,7 @@
 ***
 ### Goals for this week:
 > Talk to my dad on more ideas he wants implemented into the survey software :white_check_mark:
+
 > Start on doing research on Django and create a basic webpage displaying 'testing' :white_check_mark:
 
 ## Monday 6th March
