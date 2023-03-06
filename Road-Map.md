@@ -1,11 +1,11 @@
 1. Project Ideas
-* Client/Stakeholders
-* Proposal
+> Client/Stakeholders
+> Proposal
 2. Research
-* Has it been done before
-* Mthodologies
-* Concepts
+> Has it been done before
+> Methodologies
+> Concepts
 3. Development of Code
-* Reseqrch on code techniques
-* Methods/Procedures
-* Trial/Test/Retry techniques
+> Reseqrch on code techniques
+> Methods/Procedures
+> Trial/Test/Retry techniques
