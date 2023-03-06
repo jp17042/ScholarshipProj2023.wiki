@@ -23,7 +23,7 @@
 ***
 
 ## Monday 6th March
-* I did a basic foundation of the Django framework, and I create a page that just display testing in <h1> (Html)
+* I did a basic foundation of the Django framework, and I create a page that just display testing in h1 (Html)
 * I started on my proposal of my survey project. It is going to explain why I'm doing it, what I am going to use, how am I going use it, and the proccesses it is going to take.
 
 ***
