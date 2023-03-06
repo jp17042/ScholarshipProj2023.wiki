@@ -32,6 +32,8 @@
 
 > Start on doing research on Django and create a basic webpage displaying 'testing' :white_check_mark:
 
+> Create a wireframe/paper planout of my UI allowing to get Ideas on how I want my website to be layed out and what it will look like 
+
 ## Monday 6th March
 * I did a basic foundation of the Django framework to get a rough Idea around it. I also create a page that just display testing in h1 (Html syntax)
 * I started on my proposal of my survey project. It is going to explain why I'm doing it, what I am going to use, how am I going use it, and the proccesses it is going to take.
