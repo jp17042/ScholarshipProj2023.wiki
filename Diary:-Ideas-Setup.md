@@ -21,9 +21,12 @@
 * I heard Mr Ganess talking to another student in my class about this framework called Django. I did some research on this framework, and came to realise it is like the WSGI Framework flask, but on steriods. It give you a more wide varieties of commands and option you can do with it, and how complex my project is going to be I decided that this was going to be the right back end WSGI frame work I was going to implement into my project
 
 ***
+### Goals for this week:
+> Talk to my dad on more ideas he wants implemented into the survey software :white_check_mark:
+> Start on doing research on Django and create a basic webpage displaying 'testing' :white_check_mark:
 
 ## Monday 6th March
-* I did a basic foundation of the Django framework, and I create a page that just display testing in h1 (Html)
+* I did a basic foundation of the Django framework to get a rough Idea around it. I also create a page that just display testing in h1 (Html syntax)
 * I started on my proposal of my survey project. It is going to explain why I'm doing it, what I am going to use, how am I going use it, and the proccesses it is going to take.
 
 ***
