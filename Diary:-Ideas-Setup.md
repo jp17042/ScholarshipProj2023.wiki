@@ -39,3 +39,9 @@
 * I started on my proposal of my survey project. It is going to explain why I'm doing it, what I am going to use, how am I going use it, and the proccesses it is going to take.
 
 ***
+
+# Week 7, 8, 9 and 10
+### Goals for this week:
+> Finish methodologies internal to high standard
+
+* Over the course of these weeks I completed my methodologies internal that helped me design my front end of my survey software
