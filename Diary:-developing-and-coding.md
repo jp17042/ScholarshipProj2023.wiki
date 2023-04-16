@@ -2,3 +2,9 @@
 * I created a lucid chart diagram on how my program will run for each component of the website interface
 
 <img width="901" alt="Screen Shot 2023-04-16 at 10 45 50 am" src="https://user-images.githubusercontent.com/103467624/232260262-c2cf8d13-e2c5-4b15-80e7-0d1cafba27ee.png">
+
+* I started getting html templates and linking them to the websites, instead of manually adding html code into the python code. I had to create a templates folder thst would contain all the html files as django seaches the folder for any template folders the uses those html file contained in there
+
+
+***
+
