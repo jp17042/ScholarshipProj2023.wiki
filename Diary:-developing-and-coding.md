@@ -5,6 +5,7 @@
 
 * I started getting html templates and linking them to the websites, instead of manually adding html code into the python code. I had to create a templates folder thst would contain all the html files as django seaches the folder for any template folders the uses those html file contained in there
 
+* I then created a basic navbar that has some item links to the left(logo), middle(weblinks), right(signup/login), and did some basic css. I ahd to link the css in a static folder then had to not some python code imbedded into the html file to allow the link between the css and html files
 
 ***
 
