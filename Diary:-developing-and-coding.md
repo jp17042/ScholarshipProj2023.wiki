@@ -7,5 +7,7 @@
 
 * I then created a basic navbar that has some item links to the left(logo), middle(weblinks), right(signup/login), and did some basic css. I ahd to link the css in a static folder then had to not some python code imbedded into the html file to allow the link between the css and html files
 
+<img width="1308" alt="Screen Shot 2023-04-18 at 12 10 08 pm" src="https://user-images.githubusercontent.com/103467624/232651917-6dc853f1-506c-436f-8e09-bd39aecf1863.png">
+
 ***
 
