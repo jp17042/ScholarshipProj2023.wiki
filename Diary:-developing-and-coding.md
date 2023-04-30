@@ -11,3 +11,10 @@
 
 ***
 
+# Week 2 - Term 2 (1st May - 7th May)
+* I created a new app repository for my signup webpage, this included me using this command "python3 manage.py startapp singup". I then had to link this repository app to the urls in the project files aswell create an urls file in the new app repository. I then had to create a templates folders to link my signup.html files to the app.
+
+* I had an error saying the signup.html file couldnt be found, and I realised I needed to register the app in the settings.py on the project folder as an app. This fixed the error
+
+***
+
