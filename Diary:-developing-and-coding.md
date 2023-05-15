@@ -43,22 +43,9 @@
 # Week 5 -  Term 2
 
 * Now I figured out the problem I needed to recode the signup page. 
-``from django.shortcuts import render, redirect
-from django.contrib.auth.models import User
-from .forms import SignupForm
-def signup(request):
-   if request.method == 'POST':
-        form = SignupForm(request.POST)
-        if form.is_valid():
-            print('hi')
-            username = form.cleaned_data['username']
-            password = form.cleaned_data['password']
-            email = form.cleaned_data['email']
-            User.objects.create_user(username=username, password=password, email=email)
-            return redirect('/')
-        else:
-            print(form.errors)
-   else:
-       form = SignupForm()
-   return render(request, 'signup/signup.html', {'form': form})``
+<img width="634" alt="Screen Shot 2023-05-16 at 11 49 47 am" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/8abf615c-6ad8-44d0-a496-9f8167909521">
+
+*The main thing I needed to change was this line which imported the user data to the default model auth_user: 
+<img width="546" alt="Screen Shot 2023-05-16 at 11 50 35 am" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/056380be-648c-4198-89c3-045d6164c7a4">
+
 
