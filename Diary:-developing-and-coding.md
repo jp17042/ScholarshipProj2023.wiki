@@ -18,3 +18,47 @@
 
 ***
 
+# Week 3 - Term 2 ()
+* I created a signup page that rectrieved the data inputed in the html form and It tranfered to the django backend then processed it through the database and stored it
+
+***
+
+# Week 4 - Term 2 ()
+
+* I started created a login page and everything was going fine to start with. I used authenticate() module form a django plugin to authenticate the data that was retrieved from the html login form, but it wasnt doing what I wanted. It wasent going to the homepage when login is successful and instead reloaded the page. This meant it wasnt authentication properly.
+
+* I did some research and saw you can use debugging techniques to figure out the problem: print(user) which printed what was being authenticated to see if the django backend was reetrieving the correct data.
+
+* I figured out that some of the code was missing an indent so I fixed that then these errors popped up: <img width="1419" alt="Screen Shot 2023-0
+<img width="1419" alt="Screen Shot 2023-05-14 at 2 46 39 pm" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/d30406b3-5c49-4367-81dd-eb50d8f90a46">
+5-14 at 2 46 39 pm" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/4af4dc84-bb9f-4853-a93f-26e5408231d5">
+
+* I found that I had used the email as the authenticated input when really it is suppose to be username, after this error was fixed it was displaying that data was not found in the database. I thought this was strange so I inputed this line inso the console to see if there was actually that username in the data base: <> -> It came back false
+
+* I did some research and found out that by default django was saving the data to another model that was defualt and not my model that I created
+* I decided to manual put in data to the default model and the login worked perfectly
+
+***
+
+# Week 5 -  Term 2
+
+* Now I figured out the problem I needed to recode the signup page. 
+``from django.shortcuts import render, redirect
+from django.contrib.auth.models import User
+from .forms import SignupForm
+def signup(request):
+   if request.method == 'POST':
+        form = SignupForm(request.POST)
+        if form.is_valid():
+            print('hi')
+            username = form.cleaned_data['username']
+            password = form.cleaned_data['password']
+            email = form.cleaned_data['email']
+            User.objects.create_user(username=username, password=password, email=email)
+            return redirect('/')
+        else:
+            print(form.errors)
+   else:
+       form = SignupForm()
+   return render(request, 'signup/signup.html', {'form': form})``
+
