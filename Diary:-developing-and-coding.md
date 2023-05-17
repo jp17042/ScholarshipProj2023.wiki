@@ -48,4 +48,6 @@
 *The main thing I needed to change was this line which imported the user data to the default model auth_user: 
 <img width="546" alt="Screen Shot 2023-05-16 at 11 50 35 am" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/056380be-648c-4198-89c3-045d6164c7a4">
 
+* I made a logout function that when logged in the signup and logout would be hidden and logout would be visible
+
 
