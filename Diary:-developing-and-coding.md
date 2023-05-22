@@ -50,4 +50,13 @@
 
 * I made a logout function that when logged in the signup and logout would be hidden and logout would be visible
 
+# Week 6 - Term 2
 
+* Now that all the login/signup/logout functions were working, I came to the problem where I needed to create a sperate area where only the user login can access it and each user on the database has a sperate one. I viewed many websites trying to figure out of to over come this obsticale. I thoguh mabye anytime someone signs up a seperate database is made. I did some research and found a line of code that creates a database by importing the module os and using this function: 
+<img width="1021" alt="Screen Shot 2023-05-23 at 11 23 52 am" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/1a77c379-5da2-4bfe-b410-9080923479cd">
+
+*The obly problem with this is that I would have to use <> to change the route of the database which was very incovineint and took up to much storage. I contacted my uncle who is a software developer over in aussie, and he suggested instead of making a database for each user, mabye create a new table for each user within the database. This was a really good idea as It allowed for my data to be structered and made it more secure as data wasnt across multiple databases:
+
+<img width="733" alt="Screen Shot 2023-05-23 at 11 28 45 am" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/19bb6e52-ebdd-4d24-823f-0c8b1f3be907">
+
+* Above is the process in which create a seperate table within the database for each user. I used paramenters to have a different name for each table which included the ID associater with the user.
