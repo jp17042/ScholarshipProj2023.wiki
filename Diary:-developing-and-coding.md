@@ -60,3 +60,10 @@
 <img width="733" alt="Screen Shot 2023-05-23 at 11 28 45 am" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/19bb6e52-ebdd-4d24-823f-0c8b1f3be907">
 
 * Above is the process in which create a seperate table within the database for each user. I used paramenters to have a different name for each table which included the ID associater with the user.
+
+# Week 7 - Term 2
+
+*I was getting an error that the data for the actual question wasnt being saved to the database. After analysing the code I found I needed to change the code from this <img width="496" alt="Screenshot 2023-06-08 at 10 37 18 AM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/26b9a4dd-77b9-45e9-be4a-38df36ad6744">
+to this
+<img width="585" alt="Screenshot 2023-06-08 at 10 37 10 AM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/78bebbc2-247f-4624-a8fd-d9287949aa3f">
+
