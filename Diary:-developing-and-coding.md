@@ -67,3 +67,16 @@
 to this
 <img width="585" alt="Screenshot 2023-06-08 at 10 37 10 AM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/78bebbc2-247f-4624-a8fd-d9287949aa3f">
 
+* I then wanted to edit the code so the pop up box would open up exactley aligned to the search bar no matter how big or small the screen was. I used this code: 
+<img width="532" alt="Screenshot 2023-06-16 at 9 13 02 AM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/02000264-2b9a-41c0-89c4-75d9daa6ea9e">
+to dynamically adjust where the pop up box is positioned.
+* I now wanted to allow for a user to search the data in the database using the search bar that I had implemented into the survey page. I firstly search up how to do this and found that you can use javascript to send XMLHttp requests from the database to the html page. This code below shows how it is done: 
+<img width="550" alt="Screenshot 2023-06-16 at 9 16 16 AM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/172c919e-6bb1-4fd5-b5b3-daf764158f94">
+* The first function get the XLM request and stores it into a xhr variable. It then defines the url and parses datase with respinseTest, then that data is then used as a parameter for the second function which displays the results.
+* I was getting an error where is wasnt parsing the html data properly. I figured out I wasnt calling the 2nd function in javascript and instead it was calling the whole html template not the parse request data. To fix this once the data was parsed I called the second function, and this fixed it. 
+<img width="444" alt="Screenshot 2023-06-13 at 9 30 04 AM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/87e477e1-201a-461d-b8c1-ac07918d51a4">
+
+# Week 8
+
+
+
