@@ -81,7 +81,7 @@ to this
 
 # Week 8
 
-* I now 
+* The data that is search is being succesfully displayed but I am getting an error where when the search data is displayed the search bar is psuhed up
 
 
 
