@@ -81,7 +81,9 @@ to this
 
 # Week 8
 
-* The data that is search is being succesfully displayed but I am getting an error where when the search data is displayed the search bar is psuhed up
+* The data that is search is being succesfully displayed but I am getting an error where when the search data is displayed the search bar is pushed up. After debugging and trying different solutions, I found I needed to add this code into the css which made the results have a bigger margin, which removed the bug of the search bar moving up when results are displayed.
+<img width="124" alt="Screenshot 2023-06-21 at 1 27 47 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/4385cedc-e028-415f-861b-d8ed4451d2f4">
+
 
 
 
