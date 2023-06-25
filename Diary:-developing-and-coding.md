@@ -84,6 +84,8 @@ to this
 * The data that is search is being succesfully displayed but I am getting an error where when the search data is displayed the search bar is pushed up. After debugging and trying different solutions, I found I needed to add this code into the css which made the results have a bigger margin, which removed the bug of the search bar moving up when results are displayed.
 <img width="124" alt="Screenshot 2023-06-21 at 1 27 47 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/4385cedc-e028-415f-861b-d8ed4451d2f4">
 
+* I was talking to a fellow student and he suggested I use data tables to display the data as it has bilt in bootstrap and css that allows you to search organsize and display the data all in a few lines of codde. I thought this is sutable and would allow me to search for data and not have to press enter to display data. It would also allow me to see the data is a more organsied structure
+
 
 
 
