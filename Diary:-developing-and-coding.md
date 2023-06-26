@@ -86,6 +86,17 @@ to this
 
 * I was talking to a fellow student and he suggested I use data tables to display the data as it has bilt in bootstrap and css that allows you to search organsize and display the data all in a few lines of codde. I thought this is sutable and would allow me to search for data and not have to press enter to display data. It would also allow me to see the data is a more organsied structure
 
+* While implementing the datatables I was getting this error below:
+<img width="1214" alt="Screenshot 2023-06-26 at 2 40 07 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/49dd147e-fd14-433e-8ded-aa842c4cde97">
+I figured out that the [0] wasnt being excecuted properly and afetr doing some research founf I can replace [0] with .0 which allowed to get the specific data in the dict/array.
+*Bellow is what the survey page looks like now:
+<img width="1726" alt="Screenshot 2023-06-27 at 11 18 46 AM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/959588bc-8216-4892-b2f8-5bdfdaa3da3f">
+
+# Week 9
+
+* I had a break this weeke to focus on other internals
+
+# Week 10
 
 
 
