@@ -98,5 +98,11 @@ I figured out that the [0] wasnt being excecuted properly and afetr doing some r
 
 # Week 10
 
+# Term 3
+
+# Week 1
+
+* I got some feedback from my clients and they said I should make a login for companies and a seperate login for users wanting to fufil a survey. To do this I would need when logging in a page before where users can choose between company signup and clientele.
+
 
 
