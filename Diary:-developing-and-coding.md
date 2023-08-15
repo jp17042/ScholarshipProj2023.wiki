@@ -112,7 +112,8 @@ I figured out that the [0] wasnt being excecuted properly and afetr doing some r
 * I did all of the neccisary changes with these changes -
 <img width="675" alt="Screenshot 2023-08-15 at 4 36 31 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/bba02cf7-4f44-4cd2-914a-342c436c78c9">
 <img width="297" alt="Screenshot 2023-08-15 at 4 36 35 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/6348c167-8996-407a-af5c-e7c309d392c6">
-<img width="675" alt="Screenshot 2023-08-15 at 4 36 31 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/22ade794-fe5f-4b47-81bf-8ff19fbe9737">
+<img width="327" alt="Screenshot 2023-08-15 at 4 36 40 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/a4ef4781-5532-45b7-ab8b-4506a78a716c">
+
 
 
 
