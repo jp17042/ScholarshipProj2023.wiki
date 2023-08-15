@@ -102,7 +102,11 @@ I figured out that the [0] wasnt being excecuted properly and afetr doing some r
 
 # Week 1
 
-* I got some feedback from my clients and they said I should make a login for companies and a seperate login for users wanting to fufil a survey. To do this I would need when logging in a page before where users can choose between company signup and clientele.
+* I got some feedback from my clients and they said I should make a login for companies and a seperate login for users wanting to fifull a survey. To do this I would need when logging in a page before where users can choose between company signup and clientele.
 
+* I added another input to the signup page where users can input wether they are a user or using it for a business. I ran into a problem, because i am using Django build in model to save data, I cannot add a table to it. I this error message - 
 
+<img width="1260" alt="Screenshot 2023-08-07 at 2 17 59 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/91a9d9dd-d883-4cc5-8461-6e55fcb40f29">
+
+* To fix this I am going to use one of the pre built collums in djangos auth users table, which is First name, cause this made most sense.
 
