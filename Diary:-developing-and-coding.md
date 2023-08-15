@@ -114,6 +114,8 @@ I figured out that the [0] wasnt being excecuted properly and afetr doing some r
 <img width="297" alt="Screenshot 2023-08-15 at 4 36 35 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/6348c167-8996-407a-af5c-e7c309d392c6">
 <img width="327" alt="Screenshot 2023-08-15 at 4 36 40 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/a4ef4781-5532-45b7-ab8b-4506a78a716c">
 
+# Week 2
+* Now I needed to have 2 seperate pages when a person logs in under a company or a user
 
 
 
