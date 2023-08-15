@@ -109,4 +109,10 @@ I figured out that the [0] wasnt being excecuted properly and afetr doing some r
 <img width="1260" alt="Screenshot 2023-08-07 at 2 17 59 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/91a9d9dd-d883-4cc5-8461-6e55fcb40f29">
 
 * To fix this I am going to use one of the pre built collums in djangos auth users table, which is First name, cause this made most sense.
+* I did all of the neccisary changes with these changes -
+<img width="675" alt="Screenshot 2023-08-15 at 4 36 31 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/bba02cf7-4f44-4cd2-914a-342c436c78c9">
+<img width="297" alt="Screenshot 2023-08-15 at 4 36 35 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/6348c167-8996-407a-af5c-e7c309d392c6">
+<img width="675" alt="Screenshot 2023-08-15 at 4 36 31 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/22ade794-fe5f-4b47-81bf-8ff19fbe9737">
+
+
 
