@@ -121,5 +121,10 @@ and instead put this line of code
 <img width="220" alt="Screenshot 2023-08-16 at 7 47 17 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/7d97d490-9990-4c25-8ccf-dfc9ee06a13f">
 What this basically did is if the user.last_name data in the database is company, only users that are a company last name would have access to the add survey page.
 
+# Week 3
+* I messaged my stakeholder of my project, and He said that he meant that there are 2 seperate users, with the users not having a login but to have a fast and easy way to fill out the surveys, message is shown below.
+
+ 
+
 
 
