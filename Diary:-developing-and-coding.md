@@ -115,7 +115,11 @@ I figured out that the [0] wasnt being excecuted properly and afetr doing some r
 <img width="327" alt="Screenshot 2023-08-15 at 4 36 40 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/a4ef4781-5532-45b7-ab8b-4506a78a716c">
 
 # Week 2
-* Now I needed to have 2 seperate pages when a person logs in under a company or a user
+* Now I needed to have 2 seperate pages when a person logs in under a company or a user. To do this I figured out I can do a similar line of code to this 
+<img width="190" alt="Screenshot 2023-08-16 at 7 46 06 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/c448570e-2d02-44c0-9c0e-1c03ffb89736"> 
+and instead put this line of code 
+<img width="220" alt="Screenshot 2023-08-16 at 7 47 17 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/7d97d490-9990-4c25-8ccf-dfc9ee06a13f">
+What this basically did is if the user.last_name data in the database is company, only users that are a company last name would have access to the add survey page.
 
 
 
