@@ -122,7 +122,9 @@ and instead put this line of code
 What this basically did is if the user.last_name data in the database is company, only users that are a company last name would have access to the add survey page.
 
 # Week 3
-* I messaged my stakeholder of my project, and He said that he meant that there are 2 seperate users, with the users not having a login but to have a fast and easy way to fill out the surveys, message is shown below.
+* I messaged my stakeholder of my project, and He said that he meant that there are 2 seperate users, with the users instead of having a login  to make it fast and easy for users to fill out the surveys, message is shown below.
+
+* I decided the best way to have a database of emails where the surveys will be sent out to, is where users can upload a csv file of emails and that will be uploaded to the database. 
 
  
 
