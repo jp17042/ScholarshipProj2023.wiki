@@ -126,7 +126,11 @@ What this basically did is if the user.last_name data in the database is company
 
 * I decided the best way to have a database of emails where the surveys will be sent out to, is where users can upload a csv file of emails and that will be uploaded to the database. 
 
- 
+* To start with I need to have another link in the nav bar. To do this I created a link next to the logout, so only logged in users can access the account section link in the nav bar - bellow is the an image of it 
+<img width="1727" alt="Screenshot 2023-08-22 at 12 14 56 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/a89949e3-2277-4b0d-a777-2c5787c92e99">
+with this code
+<img width="320" alt="Screenshot 2023-08-22 at 12 23 11 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/ff104249-1af6-4374-93ac-99b1e706bc04">
+
 
 
 
