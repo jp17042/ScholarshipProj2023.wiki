@@ -136,8 +136,10 @@ with this code
 * I was getting this error where the new app would give this error, stating the template couldnt be found - 
 <img width="1728" alt="Screenshot 2023-08-24 at 12 05 19 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/f80efd82-d99c-4ed9-9018-20d1df74281f"> - I figured out I needed to change this code here by adding a DIRS but making it empty - 
 <img width="500" alt="Screenshot 2023-08-28 at 7 39 22 PM" src="https://github.com/jp17042/ScholarshipProj2023/assets/103467624/1ea2f37f-ef8c-44c5-bd26-4f246c9048be">
+
 * This fixed the problem :)
 * I now needed to make a csv input form on the page where a user can upload there csv form and for that data to be processed to the database
+* To do this I would
 
 
 
